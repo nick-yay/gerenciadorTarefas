@@ -1,0 +1,28 @@
+# Dependências e ambientes locais
+.packages/
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Configurações locais e segredos
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+
+# Dados gerados localmente
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xls
+
+# Builds
+dist/
+build/
