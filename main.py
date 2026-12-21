@@ -1,6 +1,4 @@
 from Tarefa import Tarefa
-from datetime import date
-from Status import Status 
 from fastapi import FastAPI, HTTPException
 from TarefaReponse import TarefaResponse
 from TarefaRequest import TarefaRequest
