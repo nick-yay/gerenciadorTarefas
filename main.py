@@ -2,12 +2,22 @@ from Tarefa import Tarefa
 from datetime import date
 from Status import Status 
 from fastapi import FastAPI
+from TarefaReponse import TarefaResponse
 
+tarefas: list[Tarefa] = []
+app=FastAPI()
+
+@app.get("/")
+def inicio():
+    return {"mensagem": "API funcionando"}
+
+@app.get("/tarefas", response_model=list[TarefaResponse])
+def getTarefas():
+    return tarefas
 
 '''
-tarefas: list[Tarefa] = []
 
-app=FastAPI()
+
 
 @app.post("/tarefas")
 def criarTarefa():

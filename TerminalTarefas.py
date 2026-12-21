@@ -1,4 +1,4 @@
-import Gerenciador
+import main
 
 print("======================")
 print("Gerenciador de Tarefas")
@@ -17,20 +17,20 @@ while True:
     opcao=input()
     
     if opcao=="1":
-        Gerenciador.criarTarefa()
+        main.criarTarefa()
         
     elif opcao=="2":
-        Gerenciador.listarTarefas()
+        main.listarTarefas()
         
     elif opcao=="3":
-        print(Gerenciador.buscarTarefa(int(input("id: "))))
+        print(main.buscarTarefa(int(input("id: "))))
         print("\n")
         
     elif opcao=="4":
-        Gerenciador.editarTarefa()
+        main.editarTarefa()
         print("\n")
         
     elif opcao=="5":
-        Gerenciador.delTarefa(int(input("id: ")))
+        main.delTarefa(int(input("id: ")))
         print("\n")
         
